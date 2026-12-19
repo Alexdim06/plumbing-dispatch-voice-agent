@@ -1,0 +1,32 @@
+{
+  "name": "Tidewell Plumbing Co.",
+  "note": "Fictional demo company. A tech with phone null is called on TECH_PHONE_NUMBER (the manager plays every tech in the demo).",
+  "metro": "Austin, TX",
+  "hours": {
+    "office": "Mon-Fri 7am-7pm, Sat 8am-2pm (Central)",
+    "emergency": "24/7"
+  },
+  "service_area": {
+    "Austin": ["78701", "78702", "78703", "78704", "78705", "78721", "78722", "78723", "78724", "78725", "78726", "78727", "78728", "78729", "78730", "78731", "78732", "78733", "78734", "78735", "78736", "78737", "78738", "78739", "78741", "78744", "78745", "78746", "78747", "78748", "78749", "78750", "78751", "78752", "78753", "78754", "78756", "78757", "78758", "78759"],
+    "Round Rock": ["78664", "78665", "78681"],
+    "Pflugerville": ["78660"],
+    "Cedar Park": ["78613"],
+    "Leander": ["78641"],
+    "Georgetown": ["78626", "78628"]
+  },
+  "techs": [
+    { "name": "Marcus Reyes", "phone": null },
+    { "name": "Dana Kowalski", "phone": null },
+    { "name": "Andre Whitfield", "phone": null }
+  ],
+  "visit_fee": { "standard": 89, "emergency": 149 },
+  "prices": {
+    "burst_pipe":    { "standard": [250, 900],  "emergency": [400, 1400] },
+    "leak":          { "standard": [150, 500],  "emergency": [250, 750] },
+    "clogged_drain": { "standard": [125, 350],  "emergency": [200, 550] },
+    "water_heater":  { "standard": [200, 1800], "emergency": [350, 2400] },
+    "sewer_backup":  { "standard": [300, 1200], "emergency": [450, 1800] },
+    "no_water":      { "standard": [150, 700],  "emergency": [250, 1000] },
+    "other":         { "standard": [125, 600],  "emergency": [200, 900] }
+  }
+}

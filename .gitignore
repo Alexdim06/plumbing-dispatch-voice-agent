@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+
+# internal, not published
+STATUS.md
+RULES.md
+PLAN.md
+research/
+qa/
+.env.*
+!.env.example
